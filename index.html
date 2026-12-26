@@ -12040,6 +12040,7 @@ a:hover { color:#1F3D28; }
         designImg.style.display = 'none';
         var live = document.createElement('iframe');
         live.className = 'design-live';
+        live.setAttribute('scrolling', 'no');
         live.title = (card.getAttribute('data-title') || 'Email') + ' email design';
         // same-origin only so the height can be measured; scripts stay blocked
         live.setAttribute('sandbox', 'allow-same-origin allow-popups allow-popups-to-escape-sandbox');
